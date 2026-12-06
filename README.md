@@ -1,7 +1,7 @@
 # MINT-SQL
 M.I.N.T. — Management of Internships, Networking, & Tracking
 
-# M.I.N.T. is a relational database designed for CIS 458 (Organizational Databases) to unify university career management for students, recruiters, and academic advisors. Built to eliminate fragmented job boards, duplicate applications, and limited advisor visibility, the system centralizes job listings, application submissions, and interview tracking in one schema.  
+### M.I.N.T. is a relational database designed for CIS 458 (Organizational Databases) to unify university career management for students, recruiters, and academic advisors. Built to eliminate fragmented job boards, duplicate applications, and limited advisor visibility, the system centralizes job listings, application submissions, and interview tracking in one schema.  
 
 # Key Highlights
 1. Relational Schema: 6 core tables (Recruiter, Advisor, JobListing, Student, Application, and Interview) structured with 6 primary keys and 5 foreign keys.
